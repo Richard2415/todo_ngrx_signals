@@ -1,0 +1,8 @@
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: #999;
+}
+.filters button.active {
+  font-weight: bold;
+  border-bottom: 2px solid blue;
+}
